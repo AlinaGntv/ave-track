@@ -281,7 +281,7 @@ export function TaskEditorSheet({
 
         {earlySheet && draft.dueDate && (
           <EarlyRemindersSheet
-            key={earlySheet.key}
+            key={`early-${earlySheet.key}`}
             open={earlySheet.open}
             value={draft.earlyReminders}
             dueDate={draft.dueDate}
@@ -303,7 +303,7 @@ export function TaskEditorSheet({
 
         {recurrenceSheet && (
           <RecurrenceSheet
-            key={recurrenceSheet.key}
+            key={`recurrence-${recurrenceSheet.key}`}
             open={recurrenceSheet.open}
             value={draft.recurrence}
             dueDate={draft.dueDate ?? today}
